@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Wine Quality Prediction</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🍷 Wine Quality Prediction</h1>
+
+    <div class="form">
+
+        <input type="number" id="fa" placeholder="Fixed Acidity">
+        <input type="number" id="va" placeholder="Volatile Acidity">
+        <input type="number" id="ca" placeholder="Citric Acid">
+        <input type="number" id="rs" placeholder="Residual Sugar">
+        <input type="number" id="ch" placeholder="Chlorides">
+        <input type="number" id="fsd" placeholder="Free Sulfur Dioxide">
+        <input type="number" id="tsd" placeholder="Total Sulfur Dioxide">
+        <input type="number" id="den" placeholder="Density">
+        <input type="number" id="ph" placeholder="pH">
+        <input type="number" id="sul" placeholder="Sulphates">
+        <input type="number" id="alc" placeholder="Alcohol">
+
+        <button onclick="predictWine()">Predict Quality</button>
+
+    </div>
+
+    <div class="result">
+        <h2 id="quality">Quality: --</h2>
+        <p id="category">Category: Waiting...</p>
+    </div>
+
+    <canvas id="wineChart"></canvas>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
