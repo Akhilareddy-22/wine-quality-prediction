@@ -4,7 +4,7 @@ import joblib
 import matplotlib.pyplot as plt
 
 # Load trained model
-model = joblib.load("models/random_forest_model.pkl")
+model = joblib.load("random_forest_model.pkl")
 
 # App Title
 st.set_page_config(page_title="Wine Quality Prediction", layout="wide")
